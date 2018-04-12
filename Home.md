@@ -4,6 +4,8 @@ Welcome to the mobile_robotics_final wiki!
 
 ## Description of our project
 
+Our project is Object Pose Estimation via Curvature-based ICP for Goal-Oriented Robot Manipulation.
+
 high level
 
 incorporate curvature to icp
