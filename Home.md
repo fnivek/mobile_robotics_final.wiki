@@ -10,7 +10,7 @@ video/gif
 
 
 ## Links
-* [How to run the code]()
+* [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
 * [Technical details]()
 * [Link to the paper](https://www.google.com)
 * [Link to the course website](https://)
