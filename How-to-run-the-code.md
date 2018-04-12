@@ -25,3 +25,7 @@ Run the experiment with our example data and default setting by:
 Run the experiment with our example data and default setting by:
 
 `frame_to_frame(false)`
+
+### Tips
+
+You need the [Aerospace Toolbox](https://www.mathworks.com/help/aerotbx/) in Matlab to run optimize.m
