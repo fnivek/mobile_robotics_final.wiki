@@ -12,7 +12,7 @@ First go to the right path in your Matlab.
 
 Run the experiment with our example data and default setting by: 
 
-`run(false,false)`
+`run(true,false)`
 
 ### Run the Model-to-Model Experiment
 
