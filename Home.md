@@ -2,19 +2,18 @@
 
 Welcome to the mobile_robotics_final wiki!
 
-video/gif
+## Description of our project
 
-description of the project
 high level
 incorporate curvature to icp
-
-authors
-
-links to other pages:
-* how to run the code
-* technical details
-* link to the paper
-* link to the course website
+video/gif
 
 
+## Links
+* [How to run the code]()
+* [Technical details]()
+* [Link to the paper](https://www.google.com)
+* [Link to the course website](https://)
+
+## Authors
 
