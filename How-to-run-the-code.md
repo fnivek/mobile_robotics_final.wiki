@@ -6,25 +6,25 @@
 
 ## Usage
 
-First go to the right path in your Matlab.
+First go to the correct path in your Matlab.
 
 ### Run the Model-to-Scene Experiment
 
 Run the experiment with our example data and default setting by: 
 
-`run(true,false)`
+`run('mts',false)`
 
 ### Run the Model-to-Model Experiment
 
 Run the experiment with our example data and default setting by:
 
-`generate_model_trans`
+`run('mtm',false)`
 
 ### Run the Frame-to-Frame Experiment
 
 Run the experiment with our example data and default setting by:
 
-`frame_to_frame(false)`
+`run('ftf',false)`
 
 ### Tips
 
