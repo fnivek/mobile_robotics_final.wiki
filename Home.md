@@ -27,7 +27,6 @@ In model-to scene experiment, we still want to find the transform matrix to map 
 
 ## Links
 * [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
-* [Technical details](https://github.com/fnivek/mobile_robotics_final/wiki/Technical-Details)
 * [Link to the paper](https://www.google.com)
 * [Link to the course website](http://robots.engin.umich.edu/mobilerobotics/)
 
