@@ -31,7 +31,9 @@ Run the code with your specification by:
 * path_to_model, path_to_scene: the path to your own data.
 * ds_ratio_source, ds_ratio_target: the down sample ratio of source and targe point cloud.
 
-### Tips
+### Dependencies
 
 * You need the [Aerospace Toolbox](https://www.mathworks.com/help/aerotbx/) in Matlab to run optimize.m
+
+### Tips
 * If you want to run the algorithm faster, please try to down sample the data (specify the down sample ratio).
