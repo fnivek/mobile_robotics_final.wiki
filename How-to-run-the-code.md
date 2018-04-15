@@ -20,17 +20,18 @@ Run the experiment with our example data and default setting by:
 
 `run('mtm',false)`
 
-### Run the Frame-to-Frame Experiment
+### Run the code with your own preferrence
 
-Run the experiment with our example data and default setting by:
+Run the code with your specification by:
 
-`run('ftf',false)`
+`run(type, makeVideo, path_to_model, path_to_scene, ds_ratio_source, ds_ratio_target)`
+
+* type : choose from 'mts', 'mtm', or 'ftf'.
+* makeVideo : boolean value, true if you want to record a video.
+* path_to_model, path_to_scene: the path to your own data.
+* ds_ratio_source, ds_ratio_target: the down sample ratio of source and targe point cloud.
 
 ### Tips
 
 * You need the [Aerospace Toolbox](https://www.mathworks.com/help/aerotbx/) in Matlab to run optimize.m
-* If you want to make a video, please set the makeVideo to true.
-* If you want to down sample the data, please set the down sample ratio.
-* If you want to use your own data, please pass the paths to your data to run.m:
-
-`run(type, makeVideo, path_to_model, path_to_scene, ds_ratio_source, ds_ratio_target)`
+* If you want to run the algorithm faster, please try to down sample the data (specify the down sample ratio).
