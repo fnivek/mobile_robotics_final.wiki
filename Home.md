@@ -22,7 +22,7 @@ TODO: Insert a video or gif of m2m experiment.
 
 The following shows how our algorithm works under model-to-scene experiment setting.
 
-![alt text](https://github.com/fnivek/mobile_robotics_final/tree/master/figures/m2s_video.gif "m2s video")
+![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/m2s_video.gif)
 
 ## Links
 * [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
