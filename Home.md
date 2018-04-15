@@ -6,25 +6,15 @@ Welcome to the mobile_robotics_final wiki!
 
 Our project is Object Pose Estimation via Curvature-based ICP for Goal-Oriented Robot Manipulation.
 
-Perception is critical for a robot to accomplish localization and manipulation tasks successfully in household environment. Object localization becomes very challenging in such complicated environment. We proposed a curvature-based Iterative Closest Point algorithm, to help the robot localize a target object in the scene. The point cloud data was collected from the Laboratory for Progress's Fetch Robot, and our result shows that we can correctly localize object from a cluttered scene.
+The purpose of our project is to enable the robot to perceive the world and accurately estimate the pose of an object from raw 3-D perception data (e.g. point clouds), and we develop a novel pose estimation method at the object level.
 
-## Collecting data
-This video shows how the data is collected by the Fetch Robot.
+Our method is a variant of the 
 
-TODO: Insert a video or gif of robot collecting data.
-## Some results
-### Model-to-Model
-
-TODO: Insert a video or gif of m2m experiment.
-
-### Model-to-Scene
-
-TODO: Insert a video or gif of m2s experiment.
+high level
 
 incorporate curvature to icp
 
 video/gif
-
 
 ## Links
 * [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
