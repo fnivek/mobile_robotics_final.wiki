@@ -12,6 +12,7 @@ Perception is critical for a robot to accomplish localization and manipulation t
 This video shows how the data is collected by the Fetch Robot.
 
 TODO: Insert a video or gif of robot collecting data.
+
 ## Some results
 ### Model-to-Model
 
@@ -20,11 +21,6 @@ TODO: Insert a video or gif of m2m experiment.
 ### Model-to-Scene
 
 TODO: Insert a video or gif of m2s experiment.
-
-incorporate curvature to icp
-
-video/gif
-
 
 ## Links
 * [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
