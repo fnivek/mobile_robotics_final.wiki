@@ -11,16 +11,17 @@ Perception is critical for a robot to accomplish localization and manipulation t
 ## Collecting data
 This video shows how the data is collected by the Fetch Robot.
 
-TODO: Insert a video or gif of robot collecting data.
+![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/collect_data.gif)
 
 ## Some results
 ### Model-to-Model
+In model-to-model experiment setting, our goal is to map the source point cloud of an object to the target point cloud of the same object. The following video visualizes the process.
 
-TODO: Insert a video or gif of m2m experiment.
+![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/m2m_video.gif)
 
 ### Model-to-Scene
 
-The following video shows how our algorithm works under model-to-scene experiment setting. Our algorithm is capable of finding a transform matrix to map the source point cloud (red) to the target point cloud (black).
+In model-to scene experiment, we still want to find the transform matrix to map the object to the target point cloud. But the target point cloud is now of a complicated scene. The following video shows how our algorithm works under model-to-scene experiment setting. Our algorithm is capable of mapping the source point cloud (red) to the target point cloud (black).
 
 ![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/m2s_video.gif)
 
