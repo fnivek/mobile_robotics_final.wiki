@@ -1,6 +1,6 @@
 # How to run the code
 
-## Git Clone the Code
+## Get the Code
 
 `git clone https://github.com/fnivek/mobile_robotics_final.git`
 
