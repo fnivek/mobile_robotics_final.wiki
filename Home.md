@@ -21,7 +21,7 @@ In model-to-model experiment setting, our goal is to map the source point cloud 
 
 ### Model-to-Scene
 
-In model-to scene experiment, we still want to find the transform matrix to map the object to the target point cloud. But the target point cloud is now of a complicated scene. The following video shows how our algorithm works under model-to-scene experiment setting. Our algorithm is capable of mapping the source point cloud (red) to the target point cloud (black).
+In model-to scene experiment, we still want to find the transform matrix to map the object to the target point cloud. But the target point cloud is now a complicated scene. The following video shows how our algorithm works under model-to-scene experiment setting. Our algorithm is capable of mapping the source point cloud (red) to the target point cloud (black).
 
 ![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/m2s_video.gif)
 
