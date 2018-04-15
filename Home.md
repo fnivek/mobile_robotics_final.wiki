@@ -20,7 +20,9 @@ TODO: Insert a video or gif of m2m experiment.
 
 ### Model-to-Scene
 
-TODO: Insert a video or gif of m2s experiment.
+The following shows how our algorithm works under model-to-scene experiment setting.
+
+![alt text](https://github.com/fnivek/mobile_robotics_final/tree/master/figures/m2s_video.gif "m2s video")
 
 ## Links
 * [How to run the code](https://github.com/fnivek/mobile_robotics_final/wiki/How-to-run-the-code)
