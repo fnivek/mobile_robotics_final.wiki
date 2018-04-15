@@ -34,3 +34,8 @@ Please refer to the following pages for detailed information.
 
 ## Authors
 
+* Justin Diep
+* Kevin French
+* Tianyang Pan
+* Yue Tang
+* Zheming Zhou
