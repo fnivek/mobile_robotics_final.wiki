@@ -20,7 +20,7 @@ TODO: Insert a video or gif of m2m experiment.
 
 ### Model-to-Scene
 
-The following shows how our algorithm works under model-to-scene experiment setting.
+The following video shows how our algorithm works under model-to-scene experiment setting. Our algorithm is capable of finding a transform matrix to map the source point cloud (red) to the target point cloud (black).
 
 ![alt text](https://github.com/fnivek/mobile_robotics_final/blob/master/figures/m2s_video.gif)
 
